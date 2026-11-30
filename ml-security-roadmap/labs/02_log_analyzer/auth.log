@@ -1,0 +1,150 @@
+Nov 28 08:00:36 webserver sshd[6741]: Failed password for admin from 185.220.101.4 port 40217 ssh2
+Nov 28 08:00:43 webserver sshd[1350]: Accepted password for sipho from 10.0.0.12 port 30933 ssh2
+Nov 28 08:00:56 webserver sshd[3281]: Failed password for root from 185.220.101.4 port 58430 ssh2
+Nov 28 08:01:13 webserver sshd[4457]: Accepted password for naledi from 10.0.0.12 port 31834 ssh2
+Nov 28 08:01:51 webserver sshd[9211]: Accepted password for thabo from 10.0.0.12 port 45763 ssh2
+Nov 28 08:02:00 webserver sshd[9918]: Failed password for admin from 185.220.101.4 port 57460 ssh2
+Nov 28 08:02:23 webserver CRON[8506]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:02:56 webserver sshd[9466]: Failed password for thabo from 45.155.205.233 port 57566 ssh2
+Nov 28 08:03:06 webserver CRON[9577]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:03:35 webserver sshd[9364]: Failed password for sipho from 10.0.0.12 port 31225 ssh2
+Nov 28 08:03:47 webserver sshd[1064]: Accepted password for thabo from 10.0.0.12 port 39817 ssh2
+Nov 28 08:04:27 webserver CRON[2971]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:05:01 webserver sshd[2011]: Failed password for root from 103.99.0.122 port 51363 ssh2
+Nov 28 08:05:37 webserver sshd[8905]: Failed password for admin from 185.220.101.4 port 36953 ssh2
+Nov 28 08:05:50 webserver CRON[5537]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:06:23 webserver sshd[1691]: Failed password for invalid user test from 185.220.101.4 port 36405 ssh2
+Nov 28 08:06:52 webserver sshd[1456]: Failed password for thabo from 196.21.45.10 port 34152 ssh2
+Nov 28 08:07:05 webserver sshd[9282]: Failed password for invalid user git from 45.155.205.233 port 63565 ssh2
+Nov 28 08:07:40 webserver sshd[8411]: Failed password for sipho from 185.220.101.4 port 63302 ssh2
+Nov 28 08:08:14 webserver sshd[9319]: Failed password for thabo from 103.99.0.122 port 46230 ssh2
+Nov 28 08:08:43 webserver sshd[5253]: Failed password for invalid user ubuntu from 185.220.101.4 port 43276 ssh2
+Nov 28 08:08:51 webserver CRON[7428]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:08:56 webserver sshd[8243]: Failed password for invalid user ubuntu from 103.99.0.122 port 50708 ssh2
+Nov 28 08:09:10 webserver sshd[8017]: Failed password for invalid user git from 185.220.101.4 port 34792 ssh2
+Nov 28 08:09:34 webserver sshd[3004]: Failed password for invalid user git from 185.220.101.4 port 40121 ssh2
+Nov 28 08:09:43 webserver CRON[8663]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:10:09 webserver sshd[4597]: Failed password for thabo from 196.21.45.10 port 36168 ssh2
+Nov 28 08:10:20 webserver sshd[3667]: Failed password for invalid user test from 103.99.0.122 port 44661 ssh2
+Nov 28 08:10:42 webserver sshd[9447]: Failed password for admin from 185.220.101.4 port 56464 ssh2
+Nov 28 08:10:48 webserver sshd[6842]: Failed password for invalid user ubuntu from 45.155.205.233 port 50874 ssh2
+Nov 28 08:11:24 webserver sshd[1319]: Failed password for admin from 185.220.101.4 port 52149 ssh2
+Nov 28 08:11:46 webserver sshd[1296]: Failed password for admin from 103.99.0.122 port 55188 ssh2
+Nov 28 08:11:51 webserver sshd[5840]: Failed password for invalid user ubuntu from 185.220.101.4 port 63571 ssh2
+Nov 28 08:12:06 webserver CRON[2716]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:12:24 webserver sshd[2377]: Failed password for thabo from 185.220.101.4 port 47404 ssh2
+Nov 28 08:12:36 webserver CRON[5430]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:12:53 webserver sshd[3122]: Accepted password for thabo from 10.0.0.12 port 57672 ssh2
+Nov 28 08:13:30 webserver sshd[9791]: Failed password for sipho from 103.99.0.122 port 63736 ssh2
+Nov 28 08:13:48 webserver sshd[6358]: Failed password for admin from 185.220.101.4 port 35862 ssh2
+Nov 28 08:14:00 webserver CRON[7968]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:14:02 webserver sshd[2186]: Failed password for thabo from 185.220.101.4 port 47624 ssh2
+Nov 28 08:14:41 webserver sshd[5268]: Accepted password for naledi from 196.21.45.10 port 35488 ssh2
+Nov 28 08:14:49 webserver sshd[2091]: Failed password for sipho from 185.220.101.4 port 47331 ssh2
+Nov 28 08:15:07 webserver sshd[6556]: Failed password for root from 103.99.0.122 port 57378 ssh2
+Nov 28 08:15:23 webserver sshd[1707]: Accepted password for thabo from 10.0.0.12 port 64531 ssh2
+Nov 28 08:15:27 webserver sshd[3645]: Accepted password for naledi from 10.0.0.15 port 47163 ssh2
+Nov 28 08:16:01 webserver sshd[6111]: Failed password for invalid user git from 185.220.101.4 port 49988 ssh2
+Nov 28 08:16:34 webserver sshd[5750]: Failed password for invalid user ubuntu from 185.220.101.4 port 59208 ssh2
+Nov 28 08:16:36 webserver sshd[5432]: Accepted password for thabo from 10.0.0.15 port 52741 ssh2
+Nov 28 08:16:38 webserver sshd[1605]: Failed password for thabo from 196.21.45.10 port 31005 ssh2
+Nov 28 08:17:09 webserver sshd[4104]: Failed password for admin from 185.220.101.4 port 63700 ssh2
+Nov 28 08:17:37 webserver sshd[8324]: Failed password for root from 185.220.101.4 port 36965 ssh2
+Nov 28 08:18:10 webserver sshd[9944]: Failed password for admin from 45.155.205.233 port 55761 ssh2
+Nov 28 08:18:32 webserver sshd[4525]: Failed password for admin from 45.155.205.233 port 45044 ssh2
+Nov 28 08:18:55 webserver sshd[3289]: Failed password for sipho from 10.0.0.15 port 56522 ssh2
+Nov 28 08:19:00 webserver sshd[3126]: Failed password for sipho from 10.0.0.12 port 30934 ssh2
+Nov 28 08:19:11 webserver sshd[5187]: Failed password for thabo from 10.0.0.15 port 58229 ssh2
+Nov 28 08:19:36 webserver CRON[9289]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:19:55 webserver sshd[5619]: Failed password for invalid user ubuntu from 185.220.101.4 port 45873 ssh2
+Nov 28 08:20:07 webserver CRON[3581]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:20:08 webserver sshd[5407]: Failed password for invalid user git from 45.155.205.233 port 59217 ssh2
+Nov 28 08:20:24 webserver sshd[6389]: Failed password for sipho from 185.220.101.4 port 51203 ssh2
+Nov 28 08:20:44 webserver CRON[4569]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:20:45 webserver sshd[6842]: Failed password for naledi from 185.220.101.4 port 41990 ssh2
+Nov 28 08:21:03 webserver sshd[2374]: Failed password for naledi from 185.220.101.4 port 61106 ssh2
+Nov 28 08:21:36 webserver sshd[4292]: Failed password for thabo from 185.220.101.4 port 46264 ssh2
+Nov 28 08:21:42 webserver sshd[2488]: Failed password for invalid user test from 45.155.205.233 port 47312 ssh2
+Nov 28 08:22:20 webserver CRON[1682]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:22:40 webserver sshd[7454]: Failed password for sipho from 185.220.101.4 port 31474 ssh2
+Nov 28 08:23:18 webserver sshd[4814]: Failed password for thabo from 185.220.101.4 port 35536 ssh2
+Nov 28 08:23:39 webserver sshd[3543]: Failed password for sipho from 45.155.205.233 port 55527 ssh2
+Nov 28 08:23:58 webserver sshd[9096]: Accepted password for naledi from 196.21.45.10 port 39795 ssh2
+Nov 28 08:24:31 webserver sshd[3371]: Failed password for thabo from 10.0.0.12 port 32869 ssh2
+Nov 28 08:25:05 webserver sshd[9282]: Failed password for sipho from 45.155.205.233 port 39129 ssh2
+Nov 28 08:25:11 webserver sshd[1263]: Failed password for thabo from 185.220.101.4 port 45069 ssh2
+Nov 28 08:25:20 webserver CRON[6909]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:25:49 webserver sshd[2718]: Failed password for invalid user test from 185.220.101.4 port 54682 ssh2
+Nov 28 08:26:05 webserver sshd[1308]: Failed password for naledi from 185.220.101.4 port 64828 ssh2
+Nov 28 08:26:10 webserver sshd[1054]: Failed password for sipho from 185.220.101.4 port 59946 ssh2
+Nov 28 08:26:44 webserver sshd[9240]: Failed password for admin from 45.155.205.233 port 36025 ssh2
+Nov 28 08:27:15 webserver CRON[5131]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:27:31 webserver sshd[2219]: Failed password for invalid user test from 185.220.101.4 port 47403 ssh2
+Nov 28 08:28:01 webserver sshd[4362]: Failed password for admin from 45.155.205.233 port 45121 ssh2
+Nov 28 08:28:32 webserver sshd[7267]: Accepted password for naledi from 196.21.45.10 port 35029 ssh2
+Nov 28 08:29:12 webserver sshd[5707]: Failed password for thabo from 185.220.101.4 port 33063 ssh2
+Nov 28 08:29:51 webserver sshd[4248]: Failed password for naledi from 185.220.101.4 port 35077 ssh2
+Nov 28 08:30:08 webserver CRON[5987]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:30:39 webserver sshd[3186]: Failed password for invalid user ubuntu from 185.220.101.4 port 30817 ssh2
+Nov 28 08:30:57 webserver CRON[2630]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:31:16 webserver sshd[4566]: Failed password for invalid user test from 45.155.205.233 port 62087 ssh2
+Nov 28 08:31:46 webserver sshd[5678]: Failed password for invalid user test from 103.99.0.122 port 60452 ssh2
+Nov 28 08:32:06 webserver sshd[2941]: Failed password for naledi from 103.99.0.122 port 43058 ssh2
+Nov 28 08:32:25 webserver sshd[8748]: Failed password for invalid user ubuntu from 185.220.101.4 port 31147 ssh2
+Nov 28 08:32:43 webserver sshd[9300]: Failed password for root from 185.220.101.4 port 59455 ssh2
+Nov 28 08:33:21 webserver sshd[4452]: Failed password for invalid user git from 45.155.205.233 port 34889 ssh2
+Nov 28 08:33:55 webserver CRON[5289]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:34:34 webserver sshd[6890]: Accepted password for thabo from 196.21.45.10 port 38690 ssh2
+Nov 28 08:34:42 webserver sshd[9335]: Failed password for invalid user test from 45.155.205.233 port 48321 ssh2
+Nov 28 08:35:14 webserver sshd[4790]: Failed password for invalid user ubuntu from 103.99.0.122 port 62629 ssh2
+Nov 28 08:35:46 webserver sshd[3606]: Failed password for naledi from 10.0.0.15 port 30235 ssh2
+Nov 28 08:35:56 webserver sshd[7642]: Failed password for invalid user git from 45.155.205.233 port 49788 ssh2
+Nov 28 08:36:04 webserver sshd[7162]: Accepted password for sipho from 10.0.0.15 port 50714 ssh2
+Nov 28 08:36:26 webserver sshd[1028]: Failed password for invalid user ubuntu from 185.220.101.4 port 51269 ssh2
+Nov 28 08:36:27 webserver sshd[2966]: Failed password for invalid user git from 45.155.205.233 port 42828 ssh2
+Nov 28 08:36:51 webserver sshd[5748]: Accepted password for sipho from 10.0.0.12 port 46594 ssh2
+Nov 28 08:37:16 webserver CRON[2251]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:37:34 webserver sshd[6909]: Failed password for admin from 103.99.0.122 port 58052 ssh2
+Nov 28 08:37:38 webserver sshd[5597]: Failed password for root from 185.220.101.4 port 36665 ssh2
+Nov 28 08:37:54 webserver sshd[5679]: Accepted password for thabo from 196.21.45.10 port 39759 ssh2
+Nov 28 08:38:15 webserver sshd[8147]: Accepted password for thabo from 10.0.0.15 port 63486 ssh2
+Nov 28 08:38:17 webserver sshd[7116]: Failed password for admin from 185.220.101.4 port 58032 ssh2
+Nov 28 08:38:23 webserver sshd[7554]: Failed password for admin from 185.220.101.4 port 43332 ssh2
+Nov 28 08:38:50 webserver CRON[8386]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:39:22 webserver sshd[3270]: Failed password for invalid user test from 185.220.101.4 port 48756 ssh2
+Nov 28 08:39:58 webserver CRON[3085]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:40:25 webserver sshd[3797]: Failed password for thabo from 103.99.0.122 port 60945 ssh2
+Nov 28 08:40:42 webserver sshd[5878]: Failed password for invalid user test from 45.155.205.233 port 46760 ssh2
+Nov 28 08:41:13 webserver sshd[4910]: Failed password for invalid user git from 185.220.101.4 port 49715 ssh2
+Nov 28 08:41:24 webserver sshd[7461]: Failed password for invalid user ubuntu from 45.155.205.233 port 37847 ssh2
+Nov 28 08:41:57 webserver sshd[2231]: Accepted password for sipho from 10.0.0.12 port 43623 ssh2
+Nov 28 08:42:26 webserver sshd[9144]: Failed password for admin from 185.220.101.4 port 44419 ssh2
+Nov 28 08:42:35 webserver sshd[8372]: Failed password for thabo from 45.155.205.233 port 58011 ssh2
+Nov 28 08:42:47 webserver sshd[4999]: Accepted password for sipho from 10.0.0.15 port 35945 ssh2
+Nov 28 08:43:03 webserver sshd[2492]: Failed password for invalid user test from 45.155.205.233 port 50924 ssh2
+Nov 28 08:43:30 webserver sshd[4311]: Failed password for invalid user git from 185.220.101.4 port 31316 ssh2
+Nov 28 08:43:55 webserver sshd[9587]: Failed password for admin from 185.220.101.4 port 43762 ssh2
+Nov 28 08:44:13 webserver sshd[2016]: Failed password for sipho from 45.155.205.233 port 62646 ssh2
+Nov 28 08:44:46 webserver sshd[6900]: Accepted password for naledi from 196.21.45.10 port 38249 ssh2
+Nov 28 08:45:04 webserver sshd[4538]: Failed password for root from 185.220.101.4 port 36068 ssh2
+Nov 28 08:45:33 webserver sshd[7300]: Accepted password for naledi from 196.21.45.10 port 56198 ssh2
+Nov 28 08:45:42 webserver sshd[6112]: Failed password for naledi from 185.220.101.4 port 31429 ssh2
+Nov 28 08:46:13 webserver CRON[9025]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:46:39 webserver sshd[1002]: Failed password for sipho from 185.220.101.4 port 34793 ssh2
+Nov 28 08:47:08 webserver sshd[9648]: Accepted password for root from 45.155.205.233 port 60680 ssh2
+Nov 28 08:47:18 webserver sshd[2786]: Failed password for sipho from 185.220.101.4 port 44666 ssh2
+Nov 28 08:47:24 webserver sshd[2784]: Failed password for naledi from 45.155.205.233 port 59971 ssh2
+Nov 28 08:47:33 webserver sshd[1647]: Failed password for root from 185.220.101.4 port 30089 ssh2
+Nov 28 08:47:42 webserver sshd[1615]: Failed password for invalid user ubuntu from 185.220.101.4 port 49908 ssh2
+Nov 28 08:47:50 webserver sshd[9654]: Failed password for invalid user test from 45.155.205.233 port 58667 ssh2
+Nov 28 08:48:10 webserver CRON[9592]: pam_unix(cron:session): session opened for user root by (uid=0)
+Nov 28 08:48:27 webserver sshd[4140]: Failed password for root from 185.220.101.4 port 55433 ssh2
+Nov 28 08:49:02 webserver sshd[1018]: Failed password for naledi from 45.155.205.233 port 30685 ssh2
+Nov 28 08:49:23 webserver sshd[8547]: Failed password for invalid user git from 185.220.101.4 port 48258 ssh2
+Nov 28 08:49:57 webserver sshd[4970]: Failed password for admin from 185.220.101.4 port 61149 ssh2
+Nov 28 08:50:24 webserver sshd[5047]: Failed password for invalid user git from 185.220.101.4 port 31918 ssh2
+Nov 28 08:50:26 webserver sshd[6036]: Failed password for naledi from 45.155.205.233 port 33624 ssh2
+Nov 28 08:50:43 webserver sshd[7881]: Failed password for invalid user test from 185.220.101.4 port 35314 ssh2
+Nov 28 08:50:58 webserver sshd[7952]: Failed password for root from 185.220.101.4 port 54262 ssh2
+Nov 28 08:51:22 webserver sshd[6538]: Failed password for sipho from 185.220.101.4 port 57561 ssh2
+Nov 28 08:51:41 webserver sshd[4245]: Failed password for admin from 185.220.101.4 port 30442 ssh2
